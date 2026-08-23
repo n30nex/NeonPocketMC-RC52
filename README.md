@@ -26,7 +26,7 @@ The RC52 renders this 3.2-second sequence natively before the companion dashboar
 
 ## Release status
 
-The current experimental release is [`v1.1.0-rc.4`](https://github.com/n30nex/NeonPocketMC-RC52/releases/tag/v1.1.0-rc.4). Use only the files attached to that GitHub Release; short-lived Actions artifacts are development builds.
+The current experimental release is [`v1.1.0-rc.5`](https://github.com/n30nex/NeonPocketMC-RC52/releases/tag/v1.1.0-rc.5). It normalizes unsupported live-GPS advert settings to saved coordinates. Use only files attached to that GitHub Release; short-lived Actions artifacts are development builds.
 
 This release adds native USB and retains the animated startup and triple-press Home/clear shortcut. It is still a release candidate, not a final stable release.
 
@@ -85,7 +85,7 @@ The artifact is application-only. It must be copied through the RC52 UF2 bootloa
 
 ## 1.1 RC4 qualification
 
-The exact release commit and build links are recorded on the [1.1 RC4 release page](https://github.com/n30nex/NeonPocketMC-RC52/releases/tag/v1.1.0-rc.4). GitHub Actions builds both RC52 images, validates their UF2 family and application address, runs upstream unit tests, and regression-builds an existing nRF52 companion target.
+The exact release commit and build links are recorded on the [1.1 RC5 release page](https://github.com/n30nex/NeonPocketMC-RC52/releases/tag/v1.1.0-rc.5). GitHub Actions builds both RC52 images, validates their UF2 family and application address, runs upstream unit tests, and regression-builds an existing nRF52 companion target.
 
 The underlying RC52 TFT, button, BLE, and LoRa port was physically accepted on the qualification unit. RC4 retains that BLE image and adds the exact-build native-USB image. Longer endurance testing and physical battery-ADC calibration remain deferred.
 
