@@ -30,7 +30,7 @@ The current experimental release is [`v1.1.0-rc.4`](https://github.com/n30nex/Ne
 
 This release adds native USB and retains the animated startup and triple-press Home/clear shortcut. It is still a release candidate, not a final stable release.
 
-The port is pinned to MeshCore 1.17.0 at upstream commit [`727fc0512ce08bfd7b499e46daa7fca6eeec730d`](https://github.com/meshcore-dev/MeshCore/commit/727fc0512ce08bfd7b499e46daa7fca6eeec730d). The RCC6 project supplied the visual reference only; its ESP32 hardware, Web/AP transport, and release history are not included.
+The port began from MeshCore 1.17.0 at upstream commit [`727fc0512ce08bfd7b499e46daa7fca6eeec730d`](https://github.com/meshcore-dev/MeshCore/commit/727fc0512ce08bfd7b499e46daa7fca6eeec730d) and now includes the target-relevant 1.17.1 nRF52840 crypto and entropy maintenance fixes. The RCC6 project supplied the visual reference only; its ESP32 hardware, Web/AP transport, and release history are not included.
 
 ## What is included
 
